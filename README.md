@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Pranali 👋
 
-<!--
-**Pranali-2027/Pranali-2027** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year BTech student focused on AI Engineering, Generative AI, RAG systems, and full-stack AI applications.
 
-Here are some ideas to get you started:
+## 🚀 Featured Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Azure Compliance Engine
+Multimodal RAG-based video compliance auditor using Azure Video Indexer, Azure OpenAI, Azure AI Search, LangGraph, and FastAPI.
+
+### CareerForge AI
+AI-powered career assistant for resume analysis, job matching, and personalized career guidance.
+
+### Patent Innovation Predictor
+AI/ML system for analyzing patent innovation trends and predicting technology potential.
+
+## 🛠 Tech Stack
+
+Python • FastAPI • LangGraph • LangChain • Azure OpenAI • Azure AI Search • Vector Databases • React • Node.js • MongoDB • PostgreSQL
+
+## 📌 Currently Learning
+
+Advanced RAG systems, AI agents, cloud deployment, and production-ready GenAI applications.
